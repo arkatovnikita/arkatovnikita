@@ -19,7 +19,19 @@ Full-Stack Developer from Kharkiv, Ukraine, with a Bachelor's degree in Informat
 
 ## Featured project
 
-**[Orchard](https://arkatovnikita.github.io/orchard-store/)** — demo electronics store built with React and TypeScript: catalog of 780 product variants, URL-based filters, a 4-step checkout, 119 unit tests and CI/CD with GitHub Actions. [Source code](https://github.com/arkatovnikita/orchard-store)
+### [Orchard — demo electronics store](https://arkatovnikita.github.io/orchard-store/)
+
+Responsive demo store built with React and TypeScript.
+
+- **Catalog** — 98 models and 780 variants with filters, sorting and search
+- **Checkout** — cart, favorites and a 4-step checkout with form validation
+- **Shareable state** — filters, sorting and checkout steps stored in the URL
+- **Quality** — 119 unit tests (Vitest) and CI/CD with GitHub Actions
+- **Performance** — Lighthouse mobile: 98–99 performance, 100 accessibility
+
+**Stack:** React · TypeScript · React Router · SCSS Modules · Vite · Vitest
+
+[Live Demo](https://arkatovnikita.github.io/orchard-store/) · [Source Code](https://github.com/arkatovnikita/orchard-store)
 
 ## Tech stack
 
