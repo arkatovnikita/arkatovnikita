@@ -36,6 +36,6 @@ Responsive demo store built with React and TypeScript.
 
 ## Tech stack
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,redux,html,css,sass,nodejs,express,postgres,git,githubactions,vite,vitest" />
 </p>
