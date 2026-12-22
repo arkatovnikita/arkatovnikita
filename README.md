@@ -27,7 +27,7 @@ Responsive demo store built with React and TypeScript.
 - **Checkout** — cart, favorites and a 4-step checkout with form validation
 - **Shareable state** — filters, sorting and checkout steps stored in the URL
 - **Quality** — 119 unit tests (Vitest) and CI/CD with GitHub Actions
-- **Performance** — Lighthouse mobile: 98–99 performance, 100 accessibility
+- **Performance** — Lighthouse mobile: 100 in all four categories
 
 **Stack:** React · TypeScript · React Router · SCSS Modules · Vite · Vitest
 
